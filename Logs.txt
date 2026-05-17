@@ -1,9 +1,0 @@
-Turn 1: Player bets 50.
-Turn 1: Computer calls.
-Turn 2: Player Checks.
-Turn 2: Computer Checks.
-Turn 3: Player Checks.
-Turn 3: Computer Checks.
-Turn 4: Player Checks.
-Turn 4: Computer Checks.
-Computer Wins with a One_Pair!!
